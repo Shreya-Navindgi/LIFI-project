@@ -36,10 +36,10 @@ None.
 ## Log events
 | event | when | fields |
 |---|---|---|
-| `led_on` | step 1 | none: hardware, observed only through B1's `encoded` and B6's events |
+| `led_driven` | step 1 | `counts.half_bits`, `counts.on_pct` (simulator only: real hardware can't log itself) |
 
 ## Code
-None: hardware. Circuit photo in report Fig. 1 (p. 16); no schematic exists (FN11).
+None: hardware. Circuit photo in report Fig. 1 (p. 16); no schematic exists (FN11). Simulated in `src/channel_sim.py`.
 
 ## Open questions
 - With a 220 Ω resistor and white LEDs (about 3 V forward drop), the total LED current is about (5 − 3 − 0.2) / 220 ≈ 8 mA, shared by three LEDs. Was that bright enough at 2 m?

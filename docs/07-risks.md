@@ -16,7 +16,9 @@
 | No start pattern (FN9) | High when the receiver starts late | Whole message garbled | Preamble plus start byte |
 | Ambient light and fluorescent flicker | High indoors | False edges | Shield tube, optical filter, comparator with hysteresis |
 | Claims without numbers (FN1) | Certain today | Reviewers can't trust "high accuracy" | Measure SC1-SC4 |
-| Scripts lost with the borrowed Pi (FN12) | Happened | The project can't be rerun as built | Keep code in a repository from day one |
+| Scripts lost with the borrowed Pi (FN12) | Happened | The project can't be rerun as built | Keep code in a repository from day one; the rewrite is now in this repo |
+| The rewrite's GPIO scripts have never run on a Pi | Certain today | Timing or wiring surprises on first run | Run F1 on a Pi with a scope on GPIO 17 and GPIO 27 |
+| Simulated numbers taken as measured | Medium | Wrong claims about range | Every simulated graph says "SIMULATED, assumed parameters" |
 
 ## Safety
 

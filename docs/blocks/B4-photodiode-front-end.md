@@ -37,10 +37,10 @@ None.
 ## Log events
 | event | when | fields |
 |---|---|---|
-| `pd_voltage` | step 1 | none: analog; measure with a multimeter or scope while sending a steady pattern |
+| `pd_voltage` | step 1 | `counts.swing_mv`, `counts.baseline_mv`, `counts.min_mv`, `counts.max_mv` (simulator only; on hardware, use a scope) |
 
 ## Code
-None: hardware.
+None: hardware. Simulated in `src/channel_sim.py`.
 
 ## Open questions
 - Was the photodiode on the 3.3 V or the 5 V rail?

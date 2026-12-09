@@ -36,10 +36,10 @@ None.
 ## Log events
 | event | when | fields |
 |---|---|---|
-| `channel` | step 1 | none: passive; its effects show up in B6's `no_signal` and `invalid_symbol` |
+| `channel` | step 1 | `counts.distance_cm`, `counts.ambient_pct`, `counts.blocked`, `counts.snr_db` (simulator only) |
 
 ## Code
-None.
+None in hardware. Simulated in `src/channel_sim.py`: light falls with the square of distance; room light adds a baseline that flickers at 100 Hz (assumed parameters).
 
 ## Open questions
 - What distance and angle were the demos run at? The paper says up to 2 m; the report says "a few meters".

@@ -40,7 +40,7 @@ flowchart LR
   B6 -->|K7 decoded text| S1[(S1 terminal output)]
 ```
 
-The to-be keeps the hardware as built. It adds what's missing in software: a start pattern so the receiver knows where a byte begins (FN9), a flow log with block and step for every event, and tests for the encoder and decoder that run without the hardware.
+The to-be keeps the hardware as built, except B5's threshold, which should follow the room light (FN14). In software it adds what was missing: a frame so the receiver knows where the message begins (FN9, ADR-004), a flow log with block and step for every event, and tests that run without hardware. The rewrite in `src/` implements the software side; `src/channel_sim.py` simulates B2-B5.
 
 ## Blocks
 
