@@ -2,15 +2,9 @@
 
 ## Status
 
-The transmitter and receiver scripts are on the team's Raspberry Pi and **not in this repo yet** (FN12). Until they are copied into `src/`, nothing here can be run, and there are no tests or flow log.
+The transmitter and receiver scripts are **lost** (FN12): they were only on a Raspberry Pi borrowed from the college, which has been returned. Nothing here can be run, and there are no tests or flow log.
 
-## Getting the scripts off the Pi
-
-1. Boot the Pi, or put its SD card in a laptop: the scripts are on the Linux partition (`rootfs`), usually under `/home/pi/`.
-2. Find them: `find /home -name "*.py" -newer /etc/hostname | xargs grep -l "GPIO"`
-3. Copy them into `src/` as `transmitter.py` and `receiver.py`, check they hold no passwords or Wi-Fi keys, and commit.
-
-## Run it on the Pi (once the scripts are in `src/`)
+## Run it on a Pi (if the scripts are rewritten into `src/`)
 
 ```bash
 sudo apt install python3-rpi.gpio          # Raspberry Pi OS usually has it already
@@ -20,7 +14,7 @@ python3 src/transmitter.py "HI"             # terminal 2: blinks the LEDs on GPI
 
 Wiring: see [B2](blocks/B2-led-driver.md) (GPIO 17 → 1 kΩ → 2N2222A → 3 LEDs, 220 Ω to +5 V) and [B4](blocks/B4-photodiode-front-end.md), [B5](blocks/B5-lm358-amplifier.md) (photodiode + 10 kΩ → LM358 → GPIO 27). Check the LM358's output stays under 3.3 V before connecting GPIO 27 (FN4).
 
-## Tests to add with the code
+## Tests for a rewrite
 
 | Test | What it checks | Needs hardware? |
 |---|---|---|

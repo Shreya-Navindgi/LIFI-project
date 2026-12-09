@@ -4,7 +4,7 @@
 
 - **No personal data in the system.** It sends short test messages ("HI", "Hello World") between two circuits on one desk.
 - **The team.** Names appear in the README credits and in the report and paper with the team's agreement (2026-12-09). Every email address and university number (USN) in `docs/references/` is blacked out.
-- **Secrets.** None. When the scripts are copied from the Pi, check them for Wi-Fi passwords or keys before committing.
+- **Secrets.** None.
 - **The IEEE paper.** If it is published by an IEEE conference, check its rules before sharing this repo publicly.
 
 ## Technical risks
@@ -16,7 +16,7 @@
 | No start pattern (FN9) | High when the receiver starts late | Whole message garbled | Preamble plus start byte |
 | Ambient light and fluorescent flicker | High indoors | False edges | Shield tube, optical filter, comparator with hysteresis |
 | Claims without numbers (FN1) | Certain today | Reviewers can't trust "high accuracy" | Measure SC1-SC4 |
-| Scripts lost if the SD card fails (FN12) | Medium | The project can't be rerun | Copy them into this repo |
+| Scripts lost with the borrowed Pi (FN12) | Happened | The project can't be rerun as built | Keep code in a repository from day one |
 
 ## Safety
 

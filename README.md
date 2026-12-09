@@ -4,13 +4,13 @@
 
 **Why it exists:** a cheap, short-range data link that doesn't use radio, for places where RF is unwanted or a security risk: hospitals, aircraft cabins, secure rooms.
 
-**Status of the code (as-is):** built and demonstrated in 2025 on a Raspberry Pi 4 Model B: "Hello World" up to about 2 m indoors, about 1 kbps (paper estimate). **The Python scripts are still on the Pi and in no repository** (finding FN12). So this dossier documents the design from the report, the IEEE paper and the slides; the code, tests and flow log are marked as still to add.
+**Status of the code (as-is):** built and demonstrated in 2025 on a Raspberry Pi 4 Model B: "Hello World" up to about 2 m indoors, about 1 kbps (paper estimate). **The Python scripts are lost:** they lived only on a Raspberry Pi borrowed from the college, which has been returned, and were never put in a repository (finding FN12). So this dossier documents the design from the report, the IEEE paper and the slides; there is no code, tests or flow log.
 
 **My part:** I (Shreya R Navindgi) worked on the **receiver circuit** (photodiode and LM358, blocks [B4](docs/blocks/B4-photodiode-front-end.md) and [B5](docs/blocks/B5-lm358-amplifier.md)), the **Python encoding and decoding** ([B1](docs/blocks/B1-transmitter-script.md), [B6](docs/blocks/B6-receiver-script.md)), and the **report and paper**. Mini project (Project Work-1), BMS College of Engineering, 2024-25, with Shivansh B, Shrijani Bonthala and Siri Nandihalli, guided by Dr Poornima G. Original documents: [Shivansh1969/LiFi](https://github.com/Shivansh1969/LiFi). Shivansh B, Shrijani Bonthala and Siri Nandihalli agreed to this dossier (2026-12-09).
 
 ## Run it
 
-The scripts must first be copied off the Pi into `src/` ([docs/06](docs/06-run-and-test.md#getting-the-scripts-off-the-pi)). Then, on the Pi:
+The original scripts are lost (FN12). If they are rewritten from this design into `src/`, they would run on a Raspberry Pi like this:
 
 ```bash
 python3 src/receiver.py                     # terminal 1: listens on GPIO 27
@@ -42,6 +42,6 @@ logs/                      flow.sample.jsonl goes here after the first logged ru
 
 ## What's missing, and why
 
-The dossier template asks for source code, tests and a flow log from a real run (R6, R7). These can't exist until the scripts are copied off the Pi. Everything that the report, paper and slides support is here; [docs/06](docs/06-run-and-test.md) lists exactly what to add.
+The dossier template asks for source code, tests and a flow log from a real run (R6, R7). The original scripts were lost with the borrowed Raspberry Pi, so these can't be produced from the original project. Everything that the report, paper and slides support is here; [docs/06](docs/06-run-and-test.md) lists exactly what to add.
 
 AI use: drafted with Claude (Anthropic) from the report, the IEEE paper and the slides; every file reviewed by me.

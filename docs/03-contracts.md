@@ -1,6 +1,6 @@
 # 03 Contracts
 
-One row per arrow in the [block view](02-architecture.md#to-be). Examples are worked by hand from the design; the tests are **to add with the code** (the scripts are still on the Pi, FN12), and are written so they run without the hardware.
+One row per arrow in the [block view](02-architecture.md#to-be). Examples are worked by hand from the design; the tests are **for a rewrite** (the original scripts were lost, FN12), and are written so they run without the hardware.
 
 | ID | From → To | Shape | Example | Owner | Test |
 |---|---|---|---|---|---|

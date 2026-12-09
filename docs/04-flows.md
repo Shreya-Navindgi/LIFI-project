@@ -1,6 +1,6 @@
 # 04 Flows
 
-Each flow is a path through the blocks; a step is `B<n>.<step>` from that block's page. The **Proves it with** event is the log line that will show the flow happened once the scripts are added with flow logging. **There is no flow log yet**: the scripts are on the Pi (FN12), and the report and paper record no run data (FN1).
+Each flow is a path through the blocks; a step is `B<n>.<step>` from that block's page. The **Proves it with** event is the log line that will show the flow happened if the scripts are rewritten with flow logging. **There is no flow log**: the original scripts were lost with the borrowed Pi (FN12), and the report and paper record no run data (FN1).
 
 | ID | Flow | Steps | Proves it with | Trace |
 |---|---|---|---|---|

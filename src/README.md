@@ -1,8 +1,8 @@
 # src/
 
-The original transmitter and receiver scripts are on the team's Raspberry Pi and not in any repository yet (finding FN12). [docs/06-run-and-test.md](../docs/06-run-and-test.md) explains how to copy them here.
+The original transmitter and receiver scripts are lost (finding FN12): they were only on a Raspberry Pi borrowed from the college, which has been returned.
 
-Expected files:
+A rewrite from the documented design would add:
 
 | File | Block | Does |
 |---|---|---|

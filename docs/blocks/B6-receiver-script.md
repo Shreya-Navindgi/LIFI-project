@@ -25,8 +25,8 @@
 | Key | Default | Why this value | Where it is set |
 |---|---|---|---|
 | RX pin | GPIO 27 (BCM) | As wired | Report p. 18; paper §IV-C |
-| Half-bit time | Must equal B1's (not stated; about 0.5 ms at ~1 kbps) | Sampling is timed, not clocked by the transmitter | Script (on the Pi), FN8 |
-| Edge timeout | Not stated | How long to wait before reporting no signal | Script (on the Pi) |
+| Half-bit time | Must equal B1's (not stated; about 0.5 ms at ~1 kbps) | Sampling is timed, not clocked by the transmitter | Original script (lost), FN8 |
+| Edge timeout | Not stated | How long to wait before reporting no signal | Original script (lost) |
 
 ## State
 The bits of the byte being built, and the message so far, until the run ends.
@@ -51,7 +51,7 @@ The bits of the byte being built, and the message so far, until the run ends.
 | `message_decoded` | step 4 | `counts.chars`, `counts.bits`, `counts.errors`; `duration_ms` |
 
 ## Code
-As-is: on the team's Raspberry Pi, not in any repo (FN12). To-be: `src/receiver.py`.
+As-is: lost with the borrowed Raspberry Pi (FN12). To-be: `src/receiver.py`.
 
 ## Open questions
 - Did the receiver sample on a timer, or wait for each edge with `GPIO.wait_for_edge`/interrupts? This decides how it copes with timing drift.

@@ -26,8 +26,8 @@
 | Key | Default | Why this value | Where it is set |
 |---|---|---|---|
 | TX pin | GPIO 17 (BCM) | As wired | Report p. 17; paper §IV-B |
-| Half-bit time | not stated; about 0.5 ms for the paper's ~1 kbps estimate | Must match B6 exactly | Script (on the Pi), FN8 |
-| Bit order | MSB first (assumed) | Common choice; must match B6 | Script (on the Pi) |
+| Half-bit time | not stated; about 0.5 ms for the paper's ~1 kbps estimate | Must match B6 exactly | Original script (lost), FN8 |
+| Bit order | MSB first (assumed) | Common choice; must match B6 | Original script (lost) |
 
 ## State
 None between messages.
@@ -50,7 +50,7 @@ None between messages.
 | `tx_aborted` | step 5 | error text |
 
 ## Code
-As-is: on the team's Raspberry Pi, not in any repo (FN12). To-be: `src/transmitter.py`.
+As-is: lost with the borrowed Raspberry Pi (FN12). To-be: `src/transmitter.py`.
 
 ## Open questions
 - What half-bit time was used? The paper's "approximately 1 kbps" suggests 0.5 ms.
