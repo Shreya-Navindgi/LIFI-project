@@ -1,0 +1,5 @@
+# Laptop (tests, simulator, graphs). Python 3.11-3.13.
+matplotlib==3.11.2          # src/sweep.py graph
+pytest==9.2.0
+# On the Raspberry Pi only (transmitter.py, receiver.py): RPi.GPIO, usually preinstalled
+# on Raspberry Pi OS; otherwise: sudo apt install python3-rpi.gpio
